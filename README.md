@@ -6,3 +6,7 @@ Este primeiro commit e uma copia fiel do deploy de producao dpl_GjWZ99TTECmpA9Dn
 Os arquivos ficam em src/ exatamente como estavam publicados. MANIFEST-producao.sha256 tem o hash de cada arquivo.
 
 Banco: Supabase aeon-diagnostico (skgusslgrppjbzoewxsf). Backup das tabelas antes das mudancas: esquema backup_20261211.
+
+## Como publicar
+
+O Vercel serve a pasta src/ como raiz (vercel.json). Toda mudança entra por um branch, gera uma prévia na Vercel e só vai para produção depois de testada e aprovada.
